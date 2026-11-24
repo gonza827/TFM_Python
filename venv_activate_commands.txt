@@ -1,0 +1,2 @@
+Skip the Windows policy that not allow to execute scripts via termianl command: Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass 
+Activate the python environment: .\.venv\Scripts\Activate.ps1
