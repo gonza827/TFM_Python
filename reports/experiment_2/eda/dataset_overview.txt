@@ -1,0 +1,50 @@
+EXPERIMENT 2 DATASET OVERVIEW
+============================
+
+rows: 10000
+columns: 12
+missing_values: 0
+duplicate_rows: 0
+duplicate_sample_ids: 0
+number_of_classes: 10
+
+DATA TYPES
+sample_id               str
+label                   str
+voltage_true        float64
+current_true        float64
+temperature_true    float64
+humidity_true       float64
+voltage             float64
+current             float64
+temperature         float64
+humidity            float64
+power_true          float64
+power               float64
+
+MISSING VALUES BY COLUMN
+sample_id           0
+label               0
+voltage_true        0
+current_true        0
+temperature_true    0
+humidity_true       0
+voltage             0
+current             0
+temperature         0
+humidity            0
+power_true          0
+power               0
+
+CLASS DISTRIBUTION
+label
+normal                  1000
+overvoltage             1000
+voltage_drop            1000
+overcurrent             1000
+overtemperature         1000
+high_humidity           1000
+temperature_humidity    1000
+current_temperature     1000
+voltage_humidity        1000
+multiple_anomalies      1000

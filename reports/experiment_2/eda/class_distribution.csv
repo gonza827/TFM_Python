@@ -1,0 +1,11 @@
+label,sample_count
+normal,1000
+overvoltage,1000
+voltage_drop,1000
+overcurrent,1000
+overtemperature,1000
+high_humidity,1000
+temperature_humidity,1000
+current_temperature,1000
+voltage_humidity,1000
+multiple_anomalies,1000

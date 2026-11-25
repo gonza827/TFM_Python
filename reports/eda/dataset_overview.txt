@@ -1,0 +1,41 @@
+DATASET OVERVIEW
+================
+
+Rows: 10000
+Columns: 8
+
+DATA TYPES
+sample_id          str
+scenario_id      int64
+label              str
+voltage        float64
+current        float64
+temperature    float64
+humidity       float64
+power          float64
+
+MISSING VALUES
+sample_id      0
+scenario_id    0
+label          0
+voltage        0
+current        0
+temperature    0
+humidity       0
+power          0
+
+Duplicate rows: 0
+Duplicate sample IDs: 0
+
+CLASS DISTRIBUTION
+label
+multiple_anomalies      1000
+overtemperature         1000
+overcurrent             1000
+current_temperature     1000
+voltage_drop            1000
+overvoltage             1000
+voltage_humidity        1000
+temperature_humidity    1000
+high_humidity           1000
+normal                  1000

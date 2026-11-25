@@ -1,0 +1,41 @@
+EXPERIMENT 3 DATASET OVERVIEW
+============================
+
+TRAIN SET
+Rows: 7000
+Duplicate rows: 0
+Duplicate sample IDs: 0
+Missing values: 0
+
+Class counts:
+label
+normal                  700
+overvoltage             700
+voltage_drop            700
+overcurrent             700
+overtemperature         700
+high_humidity           700
+temperature_humidity    700
+current_temperature     700
+voltage_humidity        700
+multiple_anomalies      700
+
+TEST SET
+Rows: 3000
+Duplicate rows: 0
+Duplicate sample IDs: 0
+Missing values: 0
+
+Class counts:
+label
+normal                  300
+overvoltage             300
+voltage_drop            300
+overcurrent             300
+overtemperature         300
+high_humidity           300
+temperature_humidity    300
+current_temperature     300
+voltage_humidity        300
+multiple_anomalies      300
+

@@ -1,0 +1,60 @@
+
+========================================================================
+Thresholds
+========================================================================
+                      precision    recall  f1-score   support
+
+              normal       0.86      0.94      0.89       200
+         overvoltage       0.88      0.91      0.89       200
+        voltage_drop       0.95      0.95      0.95       200
+         overcurrent       0.97      0.94      0.95       200
+     overtemperature       0.94      0.89      0.92       200
+       high_humidity       0.96      0.92      0.94       200
+temperature_humidity       0.94      0.94      0.94       200
+ current_temperature       0.89      0.95      0.92       200
+    voltage_humidity       0.86      0.94      0.90       200
+  multiple_anomalies       1.00      0.83      0.91       200
+
+            accuracy                           0.92      2000
+           macro avg       0.92      0.92      0.92      2000
+        weighted avg       0.92      0.92      0.92      2000
+
+========================================================================
+Random Forest
+========================================================================
+                      precision    recall  f1-score   support
+
+              normal       0.88      0.88      0.88       200
+         overvoltage       0.91      0.92      0.91       200
+        voltage_drop       0.97      0.98      0.98       200
+         overcurrent       0.98      0.97      0.98       200
+     overtemperature       0.95      0.92      0.94       200
+       high_humidity       0.94      0.88      0.91       200
+temperature_humidity       0.93      0.97      0.95       200
+ current_temperature       0.97      0.97      0.97       200
+    voltage_humidity       0.90      0.94      0.92       200
+  multiple_anomalies       1.00      0.98      0.99       200
+
+            accuracy                           0.94      2000
+           macro avg       0.94      0.94      0.94      2000
+        weighted avg       0.94      0.94      0.94      2000
+
+========================================================================
+SVM
+========================================================================
+                      precision    recall  f1-score   support
+
+              normal       0.92      0.88      0.90       200
+         overvoltage       0.92      0.92      0.92       200
+        voltage_drop       0.96      0.96      0.96       200
+         overcurrent       0.96      0.97      0.97       200
+     overtemperature       0.97      0.89      0.93       200
+       high_humidity       0.96      0.87      0.91       200
+temperature_humidity       0.91      0.98      0.94       200
+ current_temperature       0.94      0.97      0.96       200
+    voltage_humidity       0.88      0.96      0.92       200
+  multiple_anomalies       0.98      1.00      0.99       200
+
+            accuracy                           0.94      2000
+           macro avg       0.94      0.94      0.94      2000
+        weighted avg       0.94      0.94      0.94      2000

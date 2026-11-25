@@ -1,0 +1,4 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,false_alarm_rate_macro,training_time_seconds,prediction_time_ms_per_sample
+Thresholds,1.0,1.0,1.0,1.0,0.0,0.0,0.0011292998678982258
+Random Forest,1.0,1.0,1.0,1.0,0.0,0.5819699000567198,0.03544790018349886
+SVM,1.0,1.0,1.0,1.0,0.0,0.040612599812448025,0.013976400252431631

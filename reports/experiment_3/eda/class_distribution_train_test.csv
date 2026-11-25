@@ -1,0 +1,11 @@
+label,train_count,test_count
+normal,700,300
+overvoltage,700,300
+voltage_drop,700,300
+overcurrent,700,300
+overtemperature,700,300
+high_humidity,700,300
+temperature_humidity,700,300
+current_temperature,700,300
+voltage_humidity,700,300
+multiple_anomalies,700,300
